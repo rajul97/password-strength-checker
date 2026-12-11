@@ -1,11 +1,11 @@
 import re
-import random
+import secrets
 import string
 import time
 
 def generate_strong_password(length=16):
     characters = string.ascii_letters + string.digits + "@$!%*?&#"
-    return ''.join(random.choice(characters) for _ in range(length))
+    return ''.join(secrets.choice(characters) for _ in range(length))
 
 def check_password_strength(password):
     print("\n🔍 Analyzing your password strength... Please wait!")
