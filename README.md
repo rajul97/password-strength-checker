@@ -1,6 +1,6 @@
 # Password Strength Checker
 
-**An interactive Python CLI that grades a password against five common policy rules, explains exactly what is missing, and suggests three strong alternatives.**
+An interactive Python CLI that grades a password against five common policy rules, explains exactly what is missing, and suggests three strong alternatives.
 
 ![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=flat-square&logo=python&logoColor=white)
 ![No dependencies](https://img.shields.io/badge/dependencies-none-2ea44f?style=flat-square)
@@ -17,7 +17,7 @@
 | Digit | at least one `0–9` |
 | Special character | at least one of `@ $ ! % * ? & #` |
 
-**Score:** 5/5 → strong · 3–4 → moderate · 0–2 → weak. Every failed rule comes with a specific fix, and three 16-character suggestions are generated with Python's `secrets` module (cryptographically secure).
+Scoring: 5 of 5 rules passed is strong, 3 or 4 is moderate, 0 to 2 is weak. Every failed rule comes with a specific fix, and three 16-character suggestions are generated with Python's `secrets` module (cryptographically secure).
 
 ## Usage
 
@@ -60,4 +60,4 @@ Rule-based checks are a starting point, not the whole story. `Password2024!` pas
 
 ---
 
-**[Rajul Gupta](https://github.com/rajul97)** · MSc Cybersecurity, UWTSD London
+[Rajul Gupta](https://github.com/rajul97) · MSc Cybersecurity, UWTSD London
